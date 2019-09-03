@@ -42,7 +42,7 @@
 |`body`   |string| nut null | 
 |`author_id`   |integer| nut null, indexed | 
 |`post_id`    |integer| nut null, indexed | 
-|`parent_comment_id`| integer| indexed | 
+|`parent_comment_id`| integer| | 
 | `created_at` |datetime  |  not null | 
 | `updated_at` | datetime  |  not null | 
 
@@ -78,13 +78,14 @@
 
 `reacted_id` unique for `reacted_type` and `user_id` combination (i.e 1 user cannot react to the same content multiple times
 
+model level inclusion validations for `reacted_type`
+
 
 ***
 
 ***
 
-##FRIENDS
-
+## FRIENDS
 | Column Name  |   data type | details| 
 | ------------- | ------------- | ------------- | 
 |`id`    | integer  | not null, primary key | 
