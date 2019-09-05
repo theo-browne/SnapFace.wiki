@@ -7,3 +7,5 @@ Welcome to the SnapFace wiki!
 [MVP List](https://github.com/theo-browne/SnapFace/wiki/_new)
 
 [Backend Routes](https://github.com/theo-browne/SnapFace/wiki/Backend-Routes)
+
+[Frontend Routes](https://github.com/theo-browne/SnapFace/wiki/Frontend-Routes)
