@@ -1,7 +1,9 @@
+Welcome to the SnapFace wiki!
+
 [Schema](https://github.com/theo-browne/SnapFace/wiki/schema)
 
 [Sample State](https://github.com/theo-browne/SnapFace/wiki/Sample-State)
 
 [MVP List](https://github.com/theo-browne/SnapFace/wiki/_new)
 
-[Backend Routes](https://github.com/theo-browne/SnapFace/wiki/Backend-Routes)Welcome to the SnapFace wiki!
+[Backend Routes](https://github.com/theo-browne/SnapFace/wiki/Backend-Routes)
