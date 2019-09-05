@@ -1,6 +1,5 @@
-
-
-```js{
+```js
+{
   entities: {
 
    posts: {
@@ -78,3 +77,4 @@
   },
   session: { currentUserId: 1 }
 }
+```
