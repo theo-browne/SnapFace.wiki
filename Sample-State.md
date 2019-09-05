@@ -1,6 +1,6 @@
 
 
-```{
+```js{
   entities: {
 
    posts: {
