@@ -6,11 +6,12 @@
 | ------------- | ------------- | ------------- | 
 |`id`  | integer  | not null, primary key | 
 |`name`| string| nut null, unique | 
-|`email`| string  | nut null, unique | 
+|`email`| string  | nut null, unique, indexed | 
 | `session_token`  | string  | not null, indexed, unique | 
 | `password_digest`  | string  |  not null | 
 | `created_at` |datetime  |  not null | 
 | `updated_at` | datetime  |  not null | 
+
 
 
 
