@@ -18,8 +18,8 @@
 * Users can edit and delete their posts
 
 ### News Feed/Profile
-* Users have a feed of the posts on all their friends' walls
-* Users profile contains all the posts on their wall
+* Users have a feed of their friend's posts
+* Users profile contains their posts
 
 ### Comments
 * Users can comment on posts and comments
